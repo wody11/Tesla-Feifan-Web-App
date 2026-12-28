@@ -1,62 +1,62 @@
 [
   {
-    "file": "10-actual-bluetooth.png",
-    "page": "ble",
-    "source": "local production-public assets verified against deployed public files by project owner assistant; original mobile render; risky text partially concealed; no hardware or external requests",
-    "masked_nodes": 40,
-    "viewport": {
-      "width": 390,
-      "height": 844
-    },
-    "api_missing_paths": 1,
-    "status": "PASS"
-  },
-  {
-    "file": "12-actual-my.png",
-    "page": "me",
-    "source": "local production-public assets verified against deployed public files by project owner assistant; original mobile render; risky text partially concealed; no hardware or external requests",
-    "masked_nodes": 40,
-    "viewport": {
-      "width": 390,
-      "height": 844
-    },
-    "api_missing_paths": 1,
-    "status": "PASS"
-  },
-  {
     "file": "09-actual-status.png",
     "page": "status",
-    "source": "local production-public assets; original mobile render; risky text partially concealed; no hardware or external requests",
-    "masked_nodes": 52,
+    "source": "verified corresponding local published static assets; native layout and visible text unchanged; original unconnected view; isolated Chrome without hardware or external requests",
     "viewport": {
       "width": 390,
       "height": 2208
     },
     "api_mocked_404": 1,
+    "other_denied_local_paths": 0,
+    "status": "PASS"
+  },
+  {
+    "file": "10-actual-bluetooth.png",
+    "page": "ble",
+    "source": "verified corresponding local published static assets; native layout and visible text unchanged; original unconnected view; isolated Chrome without hardware or external requests",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "api_mocked_404": 1,
+    "other_denied_local_paths": 0,
     "status": "PASS"
   },
   {
     "file": "11-actual-settings.png",
     "page": "settings",
-    "source": "local production-public assets; original mobile render; risky text partially concealed; no hardware or external requests",
-    "masked_nodes": 54,
+    "source": "verified corresponding local published static assets; native layout and visible text unchanged; original unconnected view; isolated Chrome without hardware or external requests",
     "viewport": {
       "width": 390,
       "height": 2594
     },
     "api_mocked_404": 1,
+    "other_denied_local_paths": 0,
+    "status": "PASS"
+  },
+  {
+    "file": "12-actual-my.png",
+    "page": "me",
+    "source": "verified corresponding local published static assets; native layout and visible text unchanged; original unconnected view; isolated Chrome without hardware or external requests",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "api_mocked_404": 1,
+    "other_denied_local_paths": 0,
     "status": "PASS"
   },
   {
     "file": "13-actual-firmware.png",
     "page": "firmware",
-    "source": "local production-public assets; original mobile render; risky text partially concealed; no hardware or external requests",
-    "masked_nodes": 52,
+    "source": "verified corresponding local published static assets; native layout and visible text unchanged; original unconnected view; isolated Chrome without hardware or external requests",
     "viewport": {
       "width": 390,
       "height": 1347
     },
     "api_mocked_404": 1,
+    "other_denied_local_paths": 0,
     "status": "PASS"
   }
 ]
