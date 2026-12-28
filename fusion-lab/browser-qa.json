@@ -1,0 +1,49 @@
+[
+  {
+    "width": 390,
+    "height": 844,
+    "passed": true,
+    "errors": [],
+    "external_requests": [],
+    "gauge_updated": true,
+    "screenshots": [
+      "mobile-home.png",
+      "mobile-status.png",
+      "mobile-gauge.png",
+      "mobile-gauge-classic.png",
+      "mobile-gauge-hud.png",
+      "mobile-settings.png",
+      "mobile-settings-dark.png",
+      "mobile-ambient.png",
+      "mobile-me.png",
+      "mobile-help.png"
+    ],
+    "display_settings": true,
+    "ambient_preview": true,
+    "simulated_tone_toggle": true
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "passed": true,
+    "errors": [],
+    "external_requests": [],
+    "gauge_updated": true,
+    "screenshots": [],
+    "display_settings": true,
+    "ambient_preview": true,
+    "simulated_tone_toggle": true
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "passed": true,
+    "errors": [],
+    "external_requests": [],
+    "gauge_updated": true,
+    "screenshots": [],
+    "display_settings": true,
+    "ambient_preview": true,
+    "simulated_tone_toggle": true
+  }
+]

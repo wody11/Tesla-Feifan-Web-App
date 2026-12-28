@@ -1,0 +1,26 @@
+/* 独立演示覆盖层：不依赖原站运行时、不加载外部资源。 */
+.developer-shell{max-width:520px;margin:12px auto 90px}
+.developer-shell .hero p{margin:8px 0 0;font-size:14px}
+.demo-banner{background:var(--mint-light);border:1px solid var(--line);border-radius:8px;padding:12px;font-size:13px}
+.demo-page{padding:18px;margin-bottom:12px}
+.demo-page button,.demo-page select{min-height:40px;margin:4px;border-radius:7px;border:1px solid var(--line);padding:8px 12px}
+.demo-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:12px 0}
+.demo-metrics div{background:#f3f6f4;border-radius:8px;padding:10px 8px;word-break:break-word}
+.demo-metrics small,.demo-metrics strong{display:block}.demo-metrics small{color:var(--muted);font-size:12px}
+.demo-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:14px 0;border-bottom:1px solid var(--line)}
+.demo-gauge{text-align:center;padding:18px;border-radius:10px;background:#f4f8f7;margin:10px 0}
+.demo-gauge strong{display:block;font-size:54px}.demo-gauge strong small{font-size:16px}
+.demo-tag{background:var(--mint-light);padding:5px 9px;border-radius:8px;font-size:12px}
+.developer-tabs{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520px,100%);display:flex;justify-content:space-around;background:#fff;padding:8px 0 max(10px,env(safe-area-inset-bottom));border-top:1px solid var(--line);z-index:100}
+.developer-tabs button{min-width:60px;background:none;border:0;font-size:23px;color:#73847d;line-height:1.1}
+.developer-tabs button span{display:block;font-size:12px;margin:5px}
+.developer-tabs [aria-selected=true]{color:var(--mint-dark);font-weight:700}
+html[data-appearance=dark],html[data-appearance=dark] body{background:#1a2522;color:#e3eeea}
+html[data-appearance=dark] .demo-page,html[data-appearance=dark] .developer-tabs{background:#263830;color:#f2fbf7}
+html[data-appearance=dark] .demo-metrics div,html[data-appearance=dark] .demo-gauge{background:#334b40}
+html[data-appearance=dark] .hint{color:#b5c9be}/* 独立演示标题不使用原站蓝牙加载的动态状态图标。 */
+.developer-shell .hero{display:block;position:relative;min-height:0;padding:16px 18px;text-align:left;align-items:initial}
+.developer-shell .hero::before,.developer-shell .hero::after{display:none!important;content:none!important}
+.developer-shell .hero h1{display:block;white-space:normal;font-size:20px;line-height:1.4;margin:0;overflow-wrap:normal}
+.developer-shell .hero h1::before,.developer-shell .hero h1::after{display:none!important;content:none!important}
+.developer-shell .hero p{font-size:13px;line-height:1.4;margin:4px 0 0;white-space:normal}

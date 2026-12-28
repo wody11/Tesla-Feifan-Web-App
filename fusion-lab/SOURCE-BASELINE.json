@@ -1,0 +1,14 @@
+{
+  "reference": "status-v5-release (2026-12-19, local last candidate)",
+  "hashes": {
+    "site/index.html": "a025f3d44b4316468d1d97b25d3a671e411c2671e3f150baecd2b682e3101e1f",
+    "site/shell/appearance.css": "9d9a6db46d6ae6b1a212fa05e5650c99f510186e9f3f70f1c226e204614b7533",
+    "site/shell/gauge-view.js": "54e889372c5f3fd6b9a5f935399528333ca3d8f50550516057de96420592c399",
+    "site/shell/demo-gauge-trace.js": "27417edf954fa97b52617901fbde650ba7301fe4a739080696aa64e61e38f957",
+    "site/shell/demo-tone.js": "6263aebbccb258ee4d697acdd4e0bb18b9260d2eba446a46da65eac3194c6211",
+    "worker.mjs": "85a1e863e69532fad06ad650c3227105777a3844bfdafbbc51a3fcd09af5d722",
+    "wrangler.jsonc": "b462196e16a8f77f0d8574b266709c9307840919d812e9a8ef57e3e2c3e36492",
+    "public-asset-hashes.json": "1bdc0727708900802a2b5e1185647b341dbd83361a41f2eb11316cd49c8944e9"
+  },
+  "package_scope": "independent display-only preview; not byte-identical production"
+}

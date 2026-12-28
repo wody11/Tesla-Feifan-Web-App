@@ -1,0 +1,44 @@
+{
+  "checks": [
+    {
+      "width": 390,
+      "checks": "tab navigation, idle/online simulated connect/disconnect, gauge, light/dark theme persistence/reset, disabled upgrade, project overview, no overflow, no private domains visible",
+      "status": "PASS"
+    },
+    {
+      "width": 1280,
+      "checks": "tab navigation, idle/online simulated connect/disconnect, gauge, light/dark theme persistence/reset, disabled upgrade, project overview, no overflow, no private domains visible",
+      "status": "PASS"
+    }
+  ],
+  "screenshots": [
+    "01-mobile-status.png",
+    "02-mobile-connect-idle.png",
+    "03-mobile-connect-success.png",
+    "04-mobile-status-connected.png",
+    "05-mobile-gauge.png",
+    "06-mobile-settings.png",
+    "07-mobile-dark.png",
+    "08-mobile-about.png"
+  ],
+  "errors": [],
+  "external_requests": [],
+  "status": "PASS",
+  "original_local_redacted_screenshots": [
+    {
+      "file": "09-original-connection.png",
+      "source": "actual original local page, static DOM clone; private/risky fields removed and controls disabled; no production network",
+      "status": "PASS"
+    },
+    {
+      "file": "10-original-overview.png",
+      "source": "actual original local page, static DOM clone; private/risky fields removed and controls disabled; no production network",
+      "status": "PASS"
+    },
+    {
+      "file": "11-original-firmware.png",
+      "source": "actual original local page, static DOM clone; private/risky fields removed and controls disabled; no production network",
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "/index.html": {
+    "sha256": "3988f0325b9d0bed916cf2327f37d8abf6b2c4ce18b66683da1b02d00df8fe70",
+    "size": 8718
+  },
+  "/demo/index.html": {
+    "sha256": "07659b52c3b20ef0b94ee62833eeedb58aedf1795d21b8242df516be215fa767",
+    "size": 167
+  },
+  "/shell/appearance.css": {
+    "sha256": "6b71677b0c1d2ec21714de3b68e0f5ab1a89a87c8e7fd7667c44c8b8830bc88b",
+    "size": 31996
+  },
+  "/shell/handoff.css": {
+    "sha256": "e95ba13bd70d19dd7c33292a6bf6b483e69b92af48f17d950616231a61c2dfff",
+    "size": 675
+  },
+  "/shell/gauge-view.js": {
+    "sha256": "98b9911181e7b9eb67784efe6995bc6b630f9a2793730c9821cc43acdee0a075",
+    "size": 11763
+  },
+  "/shell/demo-tone.js": {
+    "sha256": "b79db186ce4cdbd0aa33bb5e5f452773751a7cd5b7ccb9af7390f0b5649b8850",
+    "size": 1985
+  },
+  "/shell/demo-gauge-trace.js": {
+    "sha256": "edddd19a0001eeb8637b5a25022b4446daf042b50f7c8c17045d657e1defe676",
+    "size": 954
+  },
+  "/shell/handoff.js": {
+    "sha256": "08edc6deece4a1037f029328553b60d320abd74eae51e7ed729b7220641ea401",
+    "size": 2817
+  }
+}

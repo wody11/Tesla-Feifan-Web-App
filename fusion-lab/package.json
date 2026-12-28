@@ -1,0 +1,13 @@
+{
+  "name": "tsl-fusion-lab-handoff-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test unit-public.test.mjs",
+    "start": "python serve-local.py"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

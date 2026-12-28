@@ -1,0 +1,11 @@
+{
+  "name": "tsl8-wody-developer-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node serve.mjs",
+    "test": "node --test tests/demo.test.mjs"
+  },
+  "engines": { "node": ">=22" }
+}

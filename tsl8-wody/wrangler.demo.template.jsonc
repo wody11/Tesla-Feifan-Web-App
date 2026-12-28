@@ -1,0 +1,8 @@
+{
+  // This is a new static demo Worker, NOT the existing production Worker.
+  "name": "tsl8-development-demo-CHANGE-ME",
+  "compatibility_date": "2026-12-28",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": { "directory": "./public" }
+}
