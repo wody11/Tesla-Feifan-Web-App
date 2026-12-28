@@ -11,41 +11,32 @@
 
 ## TSL8 Wody · 主版本
 
-### 原版界面展示
+主版本原网页包含四个基础页面：**状态、蓝牙、设置、我的**，以及仪表、模块信息、外观和固件管理等相关入口。
 
-从本地原版网页进行隔离、只读、脱敏的浏览器截图。蓝牙、设备操作和升级均未执行。
+以下截图直接由原版发布页面在隔离浏览器中渲染产生。已核对公开页面与本地原始发布目录的首页、CSS、主程序及四个页面模块共 8 个文件，哈希全部一致。界面保留原版布局、图标、文字及导航；未连接真实设备，仅对私密信息及不宜公开的车辆操作项做局部遮盖。
 
-| 蓝牙连接 | 我的与模块管理 | 固件选择及升级界面 |
-| :---: | :---: | :---: |
-| <img src="tsl8-wody/docs/images/09-original-connection.png" width="235" alt="原版蓝牙连接界面"> | <img src="tsl8-wody/docs/images/10-original-overview.png" width="235" alt="原版我的和模块管理界面"> | <img src="tsl8-wody/docs/images/11-original-firmware.png" width="235" alt="原版固件升级界面只读展示"> |
+### 状态与蓝牙
 
-固件页面仅展示原界面布局、示例目录及升级状态；此仓库不提供固件 BIN 文件、真实升级或刷写操作。
-
-### 功能图集
-
-下面是独立公开演示项目在手机视口运行的实际界面。数据均为模拟。
-
-**状态与连接**
-
-| 未连接状态 | 连接入口 | 模拟连接成功 |
-| :---: | :---: | :---: |
-| <img src="tsl8-wody/docs/images/01-mobile-status.png" width="235" alt="状态首页"> | <img src="tsl8-wody/docs/images/02-mobile-connect-idle.png" width="235" alt="连接入口"> | <img src="tsl8-wody/docs/images/03-mobile-connect-success.png" width="235" alt="模拟连接完成"> |
-
-**运行状态、仪表与显示**
-
-| 模块在线状态 | 仪表预览 | 显示设置 |
-| :---: | :---: | :---: |
-| <img src="tsl8-wody/docs/images/04-mobile-status-connected.png" width="235" alt="模拟模块在线"> | <img src="tsl8-wody/docs/images/05-mobile-gauge.png" width="235" alt="模拟仪表"> | <img src="tsl8-wody/docs/images/06-mobile-settings.png" width="235" alt="显示设置和升级展示"> |
-
-| 深色外观 | 我的 / 项目说明 |
+| 状态页（完整滚动） | 蓝牙页（未连接） |
 | :---: | :---: |
-| <img src="tsl8-wody/docs/images/07-mobile-dark.png" width="235" alt="深色外观"> | <img src="tsl8-wody/docs/images/08-mobile-about.png" width="235" alt="关于项目"> |
+| <img src="tsl8-wody/docs/images/09-actual-status.png" width="320" alt="原版状态页，显示实际功能布局"> | <img src="tsl8-wody/docs/images/10-actual-bluetooth.png" width="320" alt="原版蓝牙页"> |
 
-- 模块状态与连接流程：显示连接、断开、型号、版本等模拟信息。
-- 仪表：车速、电量、温度等模拟读数。
-- 显示设置：浅色、深色、跟随系统与本地偏好保存。
-- 原版模块管理与固件升级：只读展示界面，不包含实际固件或升级逻辑。
-- [TSL8 Wody 完整开发与使用说明](tsl8-wody/README.md)。
+### 设置与我的
+
+| 设置页（完整滚动） | 我的（原版设备信息、固件、模块管理入口） |
+| :---: | :---: |
+| <img src="tsl8-wody/docs/images/11-actual-settings.png" width="320" alt="原版设置页及功能分类"> | <img src="tsl8-wody/docs/images/12-actual-my.png" width="320" alt="原版我的页面"> |
+
+### 固件选择与升级
+
+<img src="tsl8-wody/docs/images/13-actual-firmware.png" width="350" alt="原版固件选择和升级页面">
+
+保留实际固件页面视觉布局与可公开的信息，仅做离线只读截图；本仓库不包含真实固件 BIN 文件、授权信息或执行升级的代码。
+
+### 开发与使用
+
+[TSL8 Wody 完整使用说明与独立本地演示](tsl8-wody/README.md)。该公开示例用于网页界面开发，独立于真实设备功能；主版本的兼容性记录来自维护者实际验证。
+
 
 ## Fusion Lab · 实验性融合风格
 
@@ -118,7 +109,7 @@ Tesla-Feifan-Web-App/
 
 ## 验证与贡献
 
-- TSL8：2 组 Node.js 单测、390px 和 1280px 的模拟 UI 浏览器测试；另有原版界面隔离只读截图。
+- TSL8：原版页面隔离只读截图；公开演示 2 组 Node.js 单测、390px 和 1280px 浏览器测试。
 - Fusion：3 组 Node.js 单测、390px、768px、1280px 的模拟 UI 浏览器测试。
 - 公开程序仅验证网页 UI 与模拟交互，不证明真实蓝牙、车辆控制或固件升级能力。
 

@@ -24,21 +24,5 @@
   "errors": [],
   "external_requests": [],
   "status": "PASS",
-  "original_local_redacted_screenshots": [
-    {
-      "file": "09-original-connection.png",
-      "source": "actual original local page, static DOM clone; private/risky fields removed and controls disabled; no production network",
-      "status": "PASS"
-    },
-    {
-      "file": "10-original-overview.png",
-      "source": "actual original local page, static DOM clone; private/risky fields removed and controls disabled; no production network",
-      "status": "PASS"
-    },
-    {
-      "file": "11-original-firmware.png",
-      "source": "actual original local page, static DOM clone; private/risky fields removed and controls disabled; no production network",
-      "status": "PASS"
-    }
-  ]
+  "original_ui_capture_file": "ORIGINAL-CAPTURE.json"
 }
